@@ -1,0 +1,221 @@
+        /* Patient Selection Container */
+.patient-selection-container {
+    background-color: #f9f9f9; /* Light gray background */
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+    max-width: 600px;
+    margin: 20px auto;
+}
+
+.patient-selection-title {
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.patient-selection-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.patient-dropdown-container {
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.patient-dropdown-label {
+    font-size: 16px;
+    color: #555;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.patient-dropdown {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    background-color: #fff;
+    color: #333;
+    transition: border-color 0.3s;
+}
+
+.patient-dropdown:focus {
+    border-color: #4CAF50; /* Green border on focus */
+    outline: none;
+}
+
+.view-history-btn {
+    background-color: #4CAF50; /* Green color */
+    color: white;
+    padding: 12px 20px;
+    text-align: center;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+    transition: background-color 0.3s ease;
+}
+
+.view-history-btn:hover {
+    background-color: #45a049; /* Darker green on hover */
+}
+
+/* Custom Styles for this section */
+.patient-history-container {
+    margin-top: 30px;
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.patient-history-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+.history-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+.history-table th, .history-table td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+.history-table th {
+    background-color: #f2f2f2;
+}
+.reminder-btn-container {
+    text-align: center;
+}
+.reminder-btn {
+    padding: 10px 20px;
+    font-size: 16px;
+    color: #fff;
+    background-color: #28a745;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.reminder-btn:hover {
+    background-color: #218838;
+}
+/* Modal Styles */
+.modal {
+    display: none; 
+    position: fixed;
+    z-index: 1; /* Ensures it stays on top */
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.4); /* Semi-transparent background */
+    padding-top: 60px;
+    transition: all 0.3s ease-in-out; /* Smooth transition when modal appears */
+}
+
+.modal-content {
+    background-color: #fefefe;
+    margin: 5% auto;
+    padding: 20px;
+    border: 1px solid #888;
+    width: 80%;
+    max-width: 500px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1); /* Subtle shadow for a modern look */
+}
+
+h2 {
+    color: #333; /* Dark color for header */
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+label {
+    font-size: 16px;
+    color: #555; /* Slightly lighter color for labels */
+    display: block;
+    margin-bottom: 8px;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0 15px 0; /* Adds space between fields */
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+input[type="date"], input[type="time"] {
+    font-family: Arial, sans-serif; /* Ensures consistent font */
+}
+
+.reminder-btn {
+    background-color: #4CAF50; /* Green color for button */
+    color: white;
+    padding: 12px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 100%; /* Full width for the button */
+    margin-top: 10px;
+    transition: background-color 0.3s ease;
+}
+
+.reminder-btn:hover {
+    background-color: #45a049; /* Darker green on hover */
+}
+
+/* Close button */
+.close {
+    color: #aaa;
+    font-size: 28px;
+    font-weight: bold;
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.close:hover,
+.close:focus {
+    color: black;
+    text-decoration: none;
+}
+
+@media (max-width: 600px) {
+    .modal-content {
+        width: 90%; /* Adjust modal size on small screens */
+    }
+
+    .reminder-btn {
+        font-size: 14px; /* Slightly smaller button text */
+    }
+
+    h2 {
+        font-size: 20px; /* Smaller heading on small screens */
+    }
+
+    label, input, select {
+        font-size: 14px; /* Make form inputs slightly smaller */
+    }
+}

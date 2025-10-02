@@ -1,0 +1,90 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #ac9595;
+}
+
+.dashboard {
+    display: flex;
+    height: 100vh;
+}
+
+.sidebar {
+    width: 25%;
+    background-color: #2c3e50;
+    color: #fff;
+    padding: 20px;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar h2 {
+    margin-top: 0;
+}
+
+.sidebar .details p {
+    margin: 10px 0;
+}
+
+.sidebar textarea {
+    width: 100%;
+    margin-top: 10px;
+    resize: none;
+    background: #34495e;
+    color: #fff;
+    border: none;
+    padding: 10px;
+}
+
+.sidebar button {
+    background-color: #e74c3c;
+    color: #fff;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    margin-top: 10px;
+    display: block;
+}
+
+.sidebar button:hover {
+    background-color: #c0392b;
+}
+
+.content {
+    flex: 1;
+    padding: 20px;
+}
+
+.content h1 {
+    margin-top: 0;
+}
+
+.content form {
+    background: #fff;
+    padding: 20px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.content label {
+    display: block;
+    margin-bottom: 10px;
+}
+
+.content input,
+.content button {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.content button {
+    background-color: #27ae60;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+
+.content button:hover {
+    background-color: #2ecc71;
+}
